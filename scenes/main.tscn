@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://ca5f4ux237mke"]
+
+[ext_resource type="Texture2D" uid="uid://darxqxpa72h2a" path="res://icon.svg" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://cic0npyqkw118" path="res://characterFranz.tscn" id="2_0wfyh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0wfyh"]
+size = Vector2(551, 124)
+
+[node name="Main" type="Node2D"]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D"]
+position = Vector2(84.25, 10.25)
+scale = Vector2(4.309, 1)
+texture = ExtResource("1_o5qli")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(84.5, 9)
+shape = SubResource("RectangleShape2D_0wfyh")
+
+[node name="CharFranz" parent="." instance=ExtResource("2_0wfyh")]
+position = Vector2(-154, -220)
