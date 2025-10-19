@@ -20,4 +20,16 @@ position = Vector2(84.5, 9)
 shape = SubResource("RectangleShape2D_0wfyh")
 
 [node name="CharFranz" parent="." instance=ExtResource("2_0wfyh")]
-position = Vector2(-154, -220)
+position = Vector2(-157, -90)
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="."]
+position = Vector2(272, -223)
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D2"]
+position = Vector2(84.25, 10.25)
+scale = Vector2(4.309, 1)
+texture = ExtResource("1_o5qli")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(84.5, 9)
+shape = SubResource("RectangleShape2D_0wfyh")

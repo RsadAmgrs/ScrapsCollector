@@ -21,7 +21,7 @@ texture = ExtResource("1_gkomx")
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D/Sprite2D"]
 position = Vector2(0, 27.494858)
 scale = Vector2(1.0000001, 0.57039285)
-zoom = Vector2(2, 2)
+zoom = Vector2(1.75, 1.75)
 position_smoothing_enabled = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
